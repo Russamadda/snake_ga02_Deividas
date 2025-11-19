@@ -1,0 +1,10 @@
+{
+    "board_size": 10,
+    "frames": 2,
+    "max_time_limit": 400,
+    "supervised": false,
+    "n_actions": 4,
+    "obstacles": false,
+    "buffer_size": 10000,
+    "version": "v17.1_pretrain"
+}
